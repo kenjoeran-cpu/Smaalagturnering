@@ -1,0 +1,26 @@
+{
+  "name": "Smålagsturnering – Tverrelvdalen IL",
+  "short_name": "Smålagsturnering",
+  "description": "Konkurransepreget smålagsspill for Tverrelvdalen IL.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f5f5",
+  "theme_color": "#ed0012",
+  "lang": "no",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
